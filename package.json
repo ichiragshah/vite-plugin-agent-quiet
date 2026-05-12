@@ -1,6 +1,6 @@
 {
   "name": "vite-plugin-agent-quiet",
-  "version": "0.0.0-development",
+  "version": "1.0.0",
   "description": "Pause Vite's HMR during AI-agent edit bursts. Coalesce many edits into one reload.",
   "keywords": [
     "vite",
