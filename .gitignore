@@ -1,0 +1,12 @@
+node_modules
+dist
+coverage
+.DS_Store
+*.log
+
+# The plugin's sentinel file — never commit a stale one.
+.agent-editing
+
+# Counter a likely global ignore of .claude/ — the example folders need theirs.
+!examples/**/.claude/
+!examples/**/.claude/**
